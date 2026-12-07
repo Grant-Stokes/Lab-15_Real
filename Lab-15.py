@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-df = pd.read_csv("data/clean_sales.csv", parse_dates=["order_date"])
+df = pd.read_csv("C:\\Users\\grant\\Lab-15_Real-1\\Data\\clean_sales (1).csv", parse_dates=["order_date"])
 df["month"] = df["order_date"].dt.month
 print(df.head())
 
